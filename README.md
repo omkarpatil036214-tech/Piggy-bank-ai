@@ -60,8 +60,8 @@ Before you begin, ensure you have installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/swarajjadhav12/piggybank-ai.git
-cd piggybank-ai
+git clone https://github.com/omkarpatil036214-tech/Piggy-bank-ai.git
+cd Piggy-bank-ai
 ```
 
 ### 2. Backend Setup
